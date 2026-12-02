@@ -6,6 +6,7 @@
   <title>Мой сайт</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 <header>
@@ -25,13 +26,34 @@
         <h1>Добро пожаловать!</h1>
         <p>Это мой сайт, созданный для учебного задания по веб-программированию.</p>
         <p>На других страницах можно узнать о проекте и найти мои контакты.</p>
+        <div class="d-flex flex-wrap gap-2 mt-2">
+          <button class="btn btn-primary" id="showMore" type="button" aria-expanded="false" aria-controls="moreText">Подробнее</button>
+          <button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#siteModal">Как устроен сайт?</button>
+        </div>
+        <p id="moreText" class="d-none mt-3 mb-0">На сайте можно посмотреть учебные проекты, переключить тему и отправить сообщение через демонстрационную форму.</p>
       </div>
     </section>
     <div class="col-md-5">
       <img src="img/illustration.svg" class="img-fluid rounded" alt="Ноутбук с примером HTML-кода">
     </div>
   </div>
+  <section class="mt-5" aria-labelledby="projectsTitle">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+      <div><p class="eyebrow mb-1">Учебная практика</p><h2 id="projectsTitle" class="section-title mb-0">Проекты</h2></div>
+      <button class="btn btn-sm btn-outline-secondary" id="themeToggle" type="button" aria-pressed="false">Тёмная тема</button>
+    </div>
+    <div id="projects" class="row g-3" aria-live="polite"><p class="text-secondary">Загружаем проекты…</p></div>
+    <p id="projectsMessage" class="small text-secondary mt-2" role="status"></p>
+  </section>
 </main>
+<div class="modal fade" id="siteModal" tabindex="-1" aria-labelledby="siteModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h2 class="modal-title fs-5" id="siteModalTitle">Что добавлено на сайт</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+    <div class="modal-body">JavaScript управляет кнопкой «Подробнее», оформляет карточки из файла JSON и проверяет поля формы. Окно сделано на компоненте Bootstrap.</div>
+    <div class="modal-footer"><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button></div>
+  </div></div>
+</div>
 <footer class="container text-center py-4">Учебный сайт</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
 </body>
 </html>

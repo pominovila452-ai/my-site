@@ -43,6 +43,67 @@ header {
   box-shadow: 0 3px 10px rgba(37, 50, 71, 0.08);
 }
 
+.eyebrow {
+  color: #315fa8;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: #253247;
+  font-size: 1.65rem;
+}
+
+.project-card {
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 22px rgba(37, 50, 71, 0.12);
+  transform: translateY(-2px);
+}
+
+.project-technology {
+  color: #315fa8;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.dark-theme {
+  background: #172033;
+  color: #e8edf5;
+}
+
+.dark-theme header,
+.dark-theme .card,
+.dark-theme .modal-content {
+  background: #222e43;
+  color: #e8edf5;
+}
+
+.dark-theme .site-name,
+.dark-theme .nav-link,
+.dark-theme h1,
+.dark-theme .section-title {
+  color: #e8edf5;
+}
+
+.dark-theme .text-secondary,
+.dark-theme footer {
+  color: #bdc7d8 !important;
+}
+
+.dark-theme .modal-header,
+.dark-theme .modal-footer {
+  border-color: #3a4962;
+}
+
+.dark-theme .btn-close {
+  filter: invert(1);
+}
+
 .home-card {
   min-height: 250px;
   display: flex;
@@ -60,7 +121,7 @@ h1 {
 }
 
 .contacts-card {
-  max-width: 600px;
+  max-width: 700px;
   margin-left: auto;
 }
 
